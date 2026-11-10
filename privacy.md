@@ -10,7 +10,7 @@ permalink: /privacy/
 ## Русский
 
 **Политика конфиденциальности Worthmark**
-Последнее обновление: 18 октября 2026. Разработчик: Agasef Memmedli. Связь: mmaries221@gmail.com.
+Последнее обновление: 9 ноября 2026. Разработчик: Agasef Memmedli. Связь: mmaries221@gmail.com.
 
 Worthmark — приложение для учёта личного капитала: активы, кредиты, страховки, долги людям и вам.
 У приложения нет своего сервера и нет своей учётной записи. Мы не продаём данные и не показываем
@@ -34,6 +34,11 @@ Android класса «сильная», BIOMETRIC_STRONG). PIN хранится
   Азербайджана (www.cbar.az) или у сервиса Frankfurter (api.frankfurter.dev). В запросе — код валюты
   и дата записи, на которую нужен курс; эти сервисы также видят IP-адрес устройства. Сумм, названий
   и имён в запросе нет.
+- **Цены криптовалют.** Чтобы показать стоимость монет, приложение запрашивает их цены в
+  долларах у CoinGecko (api.coingecko.com), а если он не ответил — у биржи Kraken (api.kraken.com);
+  при поиске монеты в форме текст поиска уходит в CoinGecko. В запросе — только
+  идентификаторы или тикеры монет (например, «bitcoin», «BTC»), текст поиска и дата цены; эти
+  сервисы также видят IP-адрес устройства. Количества монет, сумм, названий и имён в запросе нет.
 - **Отчёты об ошибках и статистика использования (только с вашего согласия).** При первом запуске
   приложение спрашивает, отправлять ли отчёты об ошибках и статистику (переключатель на первом
   экране); пока вы не выбрали, ничего не отправляется. Выбор можно изменить в «Настройки ›
@@ -124,7 +129,7 @@ Android класса «сильная», BIOMETRIC_STRONG). PIN хранится
 ## English
 
 **Worthmark Privacy Policy**
-Last updated: October 18, 2026. Developer: Agasef Memmedli. Contact: mmaries221@gmail.com.
+Last updated: November 9, 2026. Developer: Agasef Memmedli. Contact: mmaries221@gmail.com.
 
 Worthmark is a personal net worth app: assets, loans, insurance, and money lent and borrowed. The
 app has no server of its own and no account of its own. We do not sell data and show no ads.
@@ -146,6 +151,12 @@ on, the app's screen is hidden in recent apps and cannot be captured in screensh
   (www.cbar.az) or the Frankfurter service (api.frankfurter.dev) for a rate. The request contains a
   currency code and the record date the rate is needed for; these services also see the device's IP
   address. No amounts, titles or names are in the request.
+- **Crypto prices.** To show what your coins are worth, the app asks CoinGecko
+  (api.coingecko.com) for their prices in US dollars, and the Kraken exchange (api.kraken.com) if
+  CoinGecko does not answer; when you search for a coin in the form, the
+  search text goes to CoinGecko. The request contains only coin ids or tickers (for example,
+  "bitcoin", "BTC"), the search text and the date of the price; these services also see the
+  device's IP address. No coin quantities, amounts, titles or names are in the request.
 - **Crash reports and usage statistics (only with your consent).** On first launch the app asks
   whether to send crash reports and statistics (a switch on the welcome screen); nothing is sent
   until you choose. You can change the choice later in Settings › Security and data. Your answer is
