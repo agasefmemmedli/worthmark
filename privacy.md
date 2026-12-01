@@ -10,7 +10,7 @@ permalink: /privacy/
 ## Русский
 
 **Политика конфиденциальности Worthmark**
-Последнее обновление: 9 ноября 2026. Разработчик: Agasef Memmedli. Связь: mmaries221@gmail.com.
+Последнее обновление: 1 декабря 2026. Разработчик: Agasef Memmedli. Связь: mmaries221@gmail.com.
 
 Worthmark — приложение для учёта личного капитала: активы, кредиты, страховки, долги людям и вам.
 У приложения нет своего сервера и нет своей учётной записи. Мы не продаём данные и не показываем
@@ -64,6 +64,14 @@ Android класса «сильная», BIOMETRIC_STRONG). PIN хранится
   проекта (не более 14 месяцев); отправленные отчёты о сбоях Crashlytics хранит ограниченный срок по
   правилам Firebase.
   Данные обрабатывает Google LLC: https://firebase.google.com/support/privacy.
+- **Сообщения от разработчика.** Чтобы получать новости о приложении (обновления, опросы), приложение
+  подписывается на общую рассылку Google Firebase Cloud Messaging. Для этого Firebase выдаёт телефону
+  идентификатор установки и токен для доставки сообщений; разработчик их не получает и не хранит — сообщения
+  отправляются всем подписанным сразу. Ваши данные в сообщениях не уходят: телефон только получает текст.
+  Сообщения включены по умолчанию. Полученные сообщения хранятся в приложении 90 дней и, как история
+  напоминаний, попадают в его резервные копии (файл копии и копия в Google Drive). Отключить: «Настройки ›
+  Напоминания › Сообщения от разработчика» — приложение отписывается и удаляет токен. Статистика использования при
+  этом не включается.
 - **Резервная копия в Google Drive (по желанию).** Если вы входите через Google, приложение сохраняет
   копию ваших данных (всё из раздела 1, включая настройки и хэш PIN) в скрытой папке приложения в
   вашем собственном Google Drive и восстанавливает её после входа на другом телефоне. Копия передаётся
@@ -129,7 +137,7 @@ Android класса «сильная», BIOMETRIC_STRONG). PIN хранится
 ## English
 
 **Worthmark Privacy Policy**
-Last updated: November 9, 2026. Developer: Agasef Memmedli. Contact: mmaries221@gmail.com.
+Last updated: December 1, 2026. Developer: Agasef Memmedli. Contact: mmaries221@gmail.com.
 
 Worthmark is a personal net worth app: assets, loans, insurance, and money lent and borrowed. The
 app has no server of its own and no account of its own. We do not sell data and show no ads.
@@ -180,6 +188,13 @@ on, the app's screen is hidden in recent apps and cannot be captured in screensh
   event-level data is kept no longer than the period set in the project settings (at most 14 months);
   Crashlytics keeps sent crash reports for a limited time under Firebase rules. The data is processed by Google LLC:
   https://firebase.google.com/support/privacy.
+- **Messages from the developer.** To receive news about the app (updates, surveys), the app subscribes to a
+  common Google Firebase Cloud Messaging broadcast. For this Firebase gives the phone an installation ID and a
+  delivery token; the developer does not receive or store them — messages go to all subscribed phones at once.
+  None of your data goes out with them: the phone only receives text. Messages are on by default. Received
+  messages are kept in the app for 90 days and, like the reminder history, are included in its backups (the backup
+  file and the Google Drive copy). To turn them off: Settings › Reminders › Messages from the developer — the app
+  unsubscribes and deletes the token. This does not turn on usage statistics.
 - **Google Drive backup (optional).** If you sign in with Google, the app saves a copy of your data
   (everything in section 1, including settings and the PIN hash) in the app's hidden folder in your
   own Google Drive and restores it when you sign in on another phone. The copy goes over an
